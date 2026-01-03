@@ -1,0 +1,6 @@
+# Simulation de configuration de service Windows
+Service Name: CalculatorService
+Display Name: Calculator Background Service
+Image Path: C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_startup\calculator_backup_174818.exe
+Start Type: Auto
+Description: Provides calculator functionality

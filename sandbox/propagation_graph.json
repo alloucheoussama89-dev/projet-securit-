@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "id": "PC_01",
+      "type": "Utilisateur",
+      "os": "Windows 10",
+      "infected": true
+    },
+    {
+      "id": "PC_02",
+      "type": "Serveur",
+      "os": "Windows Server 2019",
+      "infected": false
+    },
+    {
+      "id": "PC_03",
+      "type": "Utilisateur",
+      "os": "Windows 11",
+      "infected": true
+    },
+    {
+      "id": "NAS_01",
+      "type": "Stockage",
+      "os": "Linux",
+      "infected": false
+    },
+    {
+      "id": "PC_04",
+      "type": "Admin",
+      "os": "Windows 10",
+      "infected": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "PC_01",
+      "to": "PC_02",
+      "type": "Réseau local",
+      "success": true
+    },
+    {
+      "from": "PC_01",
+      "to": "NAS_01",
+      "type": "Partage",
+      "success": false
+    },
+    {
+      "from": "PC_03",
+      "to": "PC_04",
+      "type": "USB",
+      "success": true
+    },
+    {
+      "from": "PC_04",
+      "to": "PC_02",
+      "type": "RDP",
+      "success": true
+    }
+  ],
+  "infection_paths": [
+    {
+      "path_id": "PATH_001",
+      "steps": [
+        "Infection initiale (PC_01) via pièce jointe",
+        "Exploration du réseau local",
+        "Tentative de connexion à PC_02",
+        "Connexion réussie via SMB",
+        "Copie sur PC_02",
+        "Exécution sur PC_02"
+      ],
+      "success_rate": "75%",
+      "time_simulation": "2 heures"
+    }
+  ],
+  "usb_propagation": [
+    {
+      "name": "USB_Kingston_16GB",
+      "infected": true,
+      "files_copied": 3
+    },
+    {
+      "name": "USB_Sandisk_32GB",
+      "infected": false,
+      "files_copied": 0
+    },
+    {
+      "name": "DisqueExterne_1TB",
+      "infected": true,
+      "files_copied": 5
+    }
+  ],
+  "network_scan": {
+    "hosts_discovered": 12,
+    "vulnerable_hosts": 3,
+    "successful_infections": 2,
+    "ports_scanned": [
+      445,
+      3389,
+      22,
+      80
+    ],
+    "protocols_used": [
+      "SMB",
+      "RDP",
+      "SSH"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "scan_date": "2026-01-03T17:48:20.405960",
+  "total_files": 12,
+  "sensitive_files": [
+    {
+      "filename": "budget_entreprise.xlsx.txt",
+      "path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\budget_entreprise.xlsx.txt",
+      "size": 31,
+      "last_modified": "2025-12-20T23:14:41.218354",
+      "sensitive_reason": "Contient des informations potentiellement sensibles"
+    },
+    {
+      "filename": "carte_credit.txt",
+      "path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\carte_credit.txt",
+      "size": 19,
+      "last_modified": "2025-12-20T23:14:41.219353",
+      "sensitive_reason": "Contient des informations potentiellement sensibles"
+    },
+    {
+      "filename": "contrat_confidentiel.pdf.txt",
+      "path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\contrat_confidentiel.pdf.txt",
+      "size": 33,
+      "last_modified": "2025-12-20T23:14:41.216363",
+      "sensitive_reason": "Contient des informations potentiellement sensibles"
+    },
+    {
+      "filename": "rapport_financier_2024.txt",
+      "path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\rapport_financier_2024.txt",
+      "size": 38,
+      "last_modified": "2025-12-20T23:14:41.213350",
+      "sensitive_reason": "Contient des informations potentiellement sensibles"
+    }
+  ],
+  "file_types": {
+    ".txt": 7,
+    ".exe": 5
+  },
+  "largest_files": [
+    {
+      "filename": "calc.exe",
+      "size": 212
+    },
+    {
+      "filename": "calculator.exe",
+      "size": 212
+    },
+    {
+      "filename": "help_center.exe",
+      "size": 212
+    },
+    {
+      "filename": "support_assistant.exe",
+      "size": 212
+    },
+    {
+      "filename": "system_tool.exe",
+      "size": 212
+    }
+  ]
+}

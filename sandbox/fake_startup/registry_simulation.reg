@@ -1,0 +1,4 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run]
+"CalculatorPro" = "C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_startup\calculator_backup_174818.exe"

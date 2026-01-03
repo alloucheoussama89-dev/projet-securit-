@@ -1,0 +1,62 @@
+[2025-12-30 14:10:38] [INFO] [SYSTEM] === DÉMARRAGE DE LA SIMULATION MALWARE ===
+[2025-12-30 14:10:38] [INFO] [SYSTEM] Dossier sandbox : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox
+[2025-12-30 14:10:38] [INFO] [SYSTEM] Log file : logs/activity_20251230_141037.log
+[2025-12-30 14:10:38] [INFO] [SYSTEM] Phase 1/5 : Simulation de persistance
+[2025-12-30 14:10:38] [INFO] [PERSISTENCE] Début de la simulation de persistance
+[2025-12-30 14:10:38] [INFO] [PERSISTENCE] Exécutable simulé copié vers : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_startup\calculator_backup_141038.exe
+[2025-12-30 14:10:38] [INFO] [PERSISTENCE] Entrée de registre simulée créée
+[2025-12-30 14:10:38] [INFO] [PERSISTENCE] Service Windows simulé configuré
+[2025-12-30 14:10:38] [INFO] [PERSISTENCE] 
+            === RÉSUMÉ PERSISTANCE SIMULÉE ===
+            1. Copie dans le démarrage : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_startup\calculator_backup_141038.exe
+            2. Entrée registre : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_startup\registry_simulation.reg
+            3. Service Windows : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_startup\service_config.txt
+            ===================================
+            
+[2025-12-30 14:10:39] [INFO] [SYSTEM] Phase 2/5 : Simulation de duplication
+[2025-12-30 14:10:39] [INFO] [DUPLICATION] Début de la simulation de duplication
+[2025-12-30 14:10:39] [INFO] [DUPLICATION] Duplication simulée vers : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_desktop\help_center.exe
+[2025-12-30 14:10:39] [INFO] [DUPLICATION] Duplication simulée vers : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_documents\help_center.exe
+[2025-12-30 14:10:39] [INFO] [DUPLICATION] Duplication simulée vers : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_temp\system_tool.exe
+[2025-12-30 14:10:39] [INFO] [DUPLICATION] Duplication simulée vers : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_downloads\calculator.exe
+[2025-12-30 14:10:39] [INFO] [DUPLICATION] Fichier caché créé : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_desktop\.system_cache.dat
+[2025-12-30 14:10:39] [INFO] [DUPLICATION] Fichier caché créé : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_desktop\thumbs.db
+[2025-12-30 14:10:39] [INFO] [DUPLICATION] Fichier caché créé : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\fake_desktop\desktop.ini
+[2025-12-30 14:10:39] [INFO] [DUPLICATION] Duplication terminée : 4 copies créées
+[2025-12-30 14:10:40] [INFO] [SYSTEM] Phase 3/5 : Simulation de scan de fichiers
+[2025-12-30 14:10:40] [INFO] [SCAN] Début du scan simulé des fichiers
+[2025-12-30 14:10:40] [INFO] [SCAN] Scan terminé : 11 fichiers analysés
+[2025-12-30 14:10:40] [INFO] [SCAN] Fichiers sensibles détectés : 4
+[2025-12-30 14:10:40] [WARNING] [SCAN] Fichier sensible : budget_entreprise.xlsx.txt
+[2025-12-30 14:10:40] [WARNING] [SCAN] Fichier sensible : carte_credit.txt
+[2025-12-30 14:10:40] [WARNING] [SCAN] Fichier sensible : contrat_confidentiel.pdf.txt
+[2025-12-30 14:10:41] [INFO] [SYSTEM] Phase 4/5 : Simulation ransomware
+[2025-12-30 14:10:41] [WARNING] [RANSOMWARE] Début de la simulation ransomware
+[2025-12-30 14:10:41] [WARNING] [RANSOMWARE] Note de rançon créée : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\README_RANSOMWARE.txt
+[2025-12-30 14:10:41] [WARNING] [RANSOMWARE] Fichier marqué comme 'verrouillé' : budget_entreprise.xlsx.txt
+[2025-12-30 14:10:41] [WARNING] [RANSOMWARE] Fichier marqué comme 'verrouillé' : carte_credit.txt
+[2025-12-30 14:10:41] [WARNING] [RANSOMWARE] Fichier marqué comme 'verrouillé' : contrat_confidentiel.pdf.txt
+[2025-12-30 14:10:41] [WARNING] [RANSOMWARE] Simulation ransomware terminée
+[2025-12-30 14:10:41] [INFO] [RANSOMWARE] 
+            === RÉSUMÉ RANSOMWARE SIMULÉ ===
+            Fichiers 'verrouillés' : 3
+            Note de rançon : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\README_RANSOMWARE.txt
+            Fichier de données : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\ransomware_simulation_data.json
+            Compte à rebours : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\countdown_simulation.txt
+            =================================
+            
+[2025-12-30 14:10:42] [INFO] [SYSTEM] Phase 5/5 : Simulation de propagation
+[2025-12-30 14:10:42] [INFO] [PROPAGATION] Début de la simulation de propagation
+[2025-12-30 14:10:42] [INFO] [PROPAGATION] 
+            === RAPPORT DE PROPAGATION SIMULÉ ===
+            Machines dans le réseau : 5
+            Machines infectées : 3
+            Taux d'infection : 60.0%
+            Connexions tentées : 4
+            Connexions réussies : 3
+            Dispositifs USB infectés : 2
+            =====================================
+            
+[2025-12-30 14:10:42] [INFO] [PROPAGATION] Graphe de propagation enregistré : C:\Users\oussa\Desktop\projet_malware_simulation\sandbox\propagation_graph.json
+[2025-12-30 14:10:42] [INFO] [SYSTEM] === SIMULATION TERMINÉE ===
+[2025-12-30 14:10:42] [INFO] [SYSTEM] L'application légitime (calculatrice) reste fonctionnelle

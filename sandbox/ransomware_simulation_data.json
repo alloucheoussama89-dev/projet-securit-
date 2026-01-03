@@ -1,0 +1,38 @@
+{
+  "simulation": true,
+  "total_files_locked": 3,
+  "lock_date": "2026-01-03T17:48:21.421005",
+  "decryption_key_simulation": "PROJECT-SECURITY-2024",
+  "locked_files": [
+    {
+      "original_file": "budget_entreprise.xlsx.txt",
+      "simulated_locked_name": "budget_entreprise.xlsx.txt.locked_simulation",
+      "original_path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\budget_entreprise.xlsx.txt",
+      "locked_path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\budget_entreprise.xlsx.txt.locked_simulation",
+      "lock_date": "2026-01-03T17:48:21.419009",
+      "simulation_key": "EDUCATIONAL-SIMULATION-12345",
+      "is_simulation": true,
+      "note": "Ce fichier n'est PAS réellement chiffré"
+    },
+    {
+      "original_file": "carte_credit.txt",
+      "simulated_locked_name": "carte_credit.txt.locked_simulation",
+      "original_path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\carte_credit.txt",
+      "locked_path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\carte_credit.txt.locked_simulation",
+      "lock_date": "2026-01-03T17:48:21.420011",
+      "simulation_key": "EDUCATIONAL-SIMULATION-12345",
+      "is_simulation": true,
+      "note": "Ce fichier n'est PAS réellement chiffré"
+    },
+    {
+      "original_file": "contrat_confidentiel.pdf.txt",
+      "simulated_locked_name": "contrat_confidentiel.pdf.txt.locked_simulation",
+      "original_path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\contrat_confidentiel.pdf.txt",
+      "locked_path": "C:\\Users\\oussa\\Desktop\\projet_malware_simulation\\sandbox\\fake_documents\\contrat_confidentiel.pdf.txt.locked_simulation",
+      "lock_date": "2026-01-03T17:48:21.420011",
+      "simulation_key": "EDUCATIONAL-SIMULATION-12345",
+      "is_simulation": true,
+      "note": "Ce fichier n'est PAS réellement chiffré"
+    }
+  ]
+}

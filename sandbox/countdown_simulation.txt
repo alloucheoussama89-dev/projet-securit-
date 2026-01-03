@@ -1,0 +1,6 @@
+=== SIMULATION COMPTE À REBOURS ===
+Temps restant : 71:59:59
+Prix initial : 0.5 BTC (simulation)
+Prix après 72h : 1.0 BTC (simulation)
+====================================
+CE N'EST QU'UNE SIMULATION !

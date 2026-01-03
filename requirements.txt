@@ -1,0 +1,15 @@
+# Ce projet utilise uniquement des modules standards de Python
+# Aucune installation supplémentaire n'est nécessaire
+# Les modules utilisés sont :
+# - tkinter (généralement inclus avec Python)
+# - logging (inclus)
+# - datetime (inclus)
+# - json (inclus)
+# - os (inclus)
+# - shutil (inclus)
+# - sys (inclus)
+# - threading (inclus)
+# - time (inclus)
+
+# Si tkinter n'est pas installé sur votre système (Linux), utilisez :
+# sudo apt-get install python3-tk
